@@ -1,0 +1,166 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:2:1-35:12
+MERGED from [com.android.support:appcompat-v7:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\a67a70d489011ff37ab1e99e042481c3\transformed\appcompat-v7-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-fragment:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\2aff3c5929bdf62aca37438d865056f7\transformed\support-fragment-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:animated-vector-drawable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\f776cabc1528e7f30200f94cb67a2d13\transformed\animated-vector-drawable-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-ui:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\89bb0c63943895d114d970f092753f07\transformed\support-core-ui-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-utils:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\e549391e4f611d9969ed16ccae5100cb\transformed\support-core-utils-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-vector-drawable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\30974a0a9122007675a69cfac256904f\transformed\support-vector-drawable-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:loader:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\9b40773e420bd5fb570a64049c47a3bc\transformed\loader-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:viewpager:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\1884b4d52f8aef101e21104430f6b45d\transformed\viewpager-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:coordinatorlayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\017470e78b8b5e0e1c1cefbb182c0c19\transformed\coordinatorlayout-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:drawerlayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\b8bfa7253038fa62c332e85d046b1d4b\transformed\drawerlayout-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:slidingpanelayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\f3240e16ca997a6033e529dcbec0f50f\transformed\slidingpanelayout-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:customview:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\1a5c5f86dece13b406c9808db65b5f36\transformed\customview-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:swiperefreshlayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\316ca7765ce9ea78fca71e7468f12704\transformed\swiperefreshlayout-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:asynclayoutinflater:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\2924676b8c07fae09d8f511db8f6a84d\transformed\asynclayoutinflater-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\26dc216a78c9b09c072a4fedfb90e4c5\transformed\support-compat-28.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\14f4eef8ab95a7aa065fc7dbd46a00b5\transformed\versionedparcelable-28.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.android.support:cursoradapter:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\ddc06f74a8cc1df3731ff404b68327dd\transformed\cursoradapter-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:runtime:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\27aa4a70234a7fd0814b9a3f64504321\transformed\runtime-1.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:documentfile:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\a63d1bb7f7cafb631b8da871a73e00f7\transformed\documentfile-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:localbroadcastmanager:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\bfc25f95cc903afc62dfbb14189b0ede\transformed\localbroadcastmanager-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:print:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\6e360b5c4343689665afd8b646bc43a9\transformed\print-28.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:viewmodel:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\2b4b647fd653665d3381c835a5f58218\transformed\viewmodel-1.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:livedata:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\3f53e5a738d7f8096115b2f0c388b9e7\transformed\livedata-1.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:livedata-core:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\f1043cd1e79da8653076836cdeece296\transformed\livedata-core-1.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.core:runtime:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\ce11e178ad7f12533ff682e1ba3b5b1a\transformed\runtime-1.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:interpolator:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\006ee261fd4adea729e6406b6febf8ed\transformed\interpolator-28.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:3:5-31
+		INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml
+	android:versionName
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:5:5-30
+		INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:2:11-69
+	android:versionCode
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:4:5-28
+		INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:7:5-81
+	android:name
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:7:22-78
+uses-permission#android.permission.INTERNET
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:8:5-67
+	android:name
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:8:22-64
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:9:5-81
+	android:name
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:9:22-78
+application
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:11:5-34:19
+INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:11:5-34:19
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\26dc216a78c9b09c072a4fedfb90e4c5\transformed\support-compat-28.0.0\AndroidManifest.xml:22:5-94
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\26dc216a78c9b09c072a4fedfb90e4c5\transformed\support-compat-28.0.0\AndroidManifest.xml:22:5-94
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\14f4eef8ab95a7aa065fc7dbd46a00b5\transformed\versionedparcelable-28.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\14f4eef8ab95a7aa065fc7dbd46a00b5\transformed\versionedparcelable-28.0.0\AndroidManifest.xml:22:5-23:19
+	android:extractNativeLibs
+		INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [com.android.support:support-compat:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\26dc216a78c9b09c072a4fedfb90e4c5\transformed\support-compat-28.0.0\AndroidManifest.xml:22:18-91
+	android:label
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:13:9-41
+	android:icon
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:12:9-42
+activity#net.micode.notes.ui.NotesListActivity
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:14:9-23:20
+	android:label
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:16:13-45
+	android:launchMode
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:17:13-43
+	android:theme
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:18:13-45
+	android:name
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:15:13-49
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:19:13-22:29
+action#android.intent.action.MAIN
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:20:17-69
+	android:name
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:21:17-77
+	android:name
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:21:27-74
+activity#net.micode.notes.ui.NoteEditActivity
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:25:9-28:48
+	android:launchMode
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:27:13-43
+	android:theme
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:28:13-45
+	android:name
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:26:13-48
+provider#net.micode.notes.data.NotesProvider
+ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:30:9-33:43
+	android:authorities
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:32:13-47
+	android:multiprocess
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:33:13-40
+	android:name
+		ADDED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml:31:13-63
+uses-sdk
+INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml
+INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml
+MERGED from [com.android.support:appcompat-v7:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\a67a70d489011ff37ab1e99e042481c3\transformed\appcompat-v7-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:appcompat-v7:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\a67a70d489011ff37ab1e99e042481c3\transformed\appcompat-v7-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-fragment:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\2aff3c5929bdf62aca37438d865056f7\transformed\support-fragment-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-fragment:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\2aff3c5929bdf62aca37438d865056f7\transformed\support-fragment-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\f776cabc1528e7f30200f94cb67a2d13\transformed\animated-vector-drawable-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\f776cabc1528e7f30200f94cb67a2d13\transformed\animated-vector-drawable-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\89bb0c63943895d114d970f092753f07\transformed\support-core-ui-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\89bb0c63943895d114d970f092753f07\transformed\support-core-ui-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\e549391e4f611d9969ed16ccae5100cb\transformed\support-core-utils-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\e549391e4f611d9969ed16ccae5100cb\transformed\support-core-utils-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\30974a0a9122007675a69cfac256904f\transformed\support-vector-drawable-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\30974a0a9122007675a69cfac256904f\transformed\support-vector-drawable-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:loader:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\9b40773e420bd5fb570a64049c47a3bc\transformed\loader-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:loader:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\9b40773e420bd5fb570a64049c47a3bc\transformed\loader-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:viewpager:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\1884b4d52f8aef101e21104430f6b45d\transformed\viewpager-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:viewpager:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\1884b4d52f8aef101e21104430f6b45d\transformed\viewpager-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:coordinatorlayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\017470e78b8b5e0e1c1cefbb182c0c19\transformed\coordinatorlayout-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:coordinatorlayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\017470e78b8b5e0e1c1cefbb182c0c19\transformed\coordinatorlayout-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:drawerlayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\b8bfa7253038fa62c332e85d046b1d4b\transformed\drawerlayout-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:drawerlayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\b8bfa7253038fa62c332e85d046b1d4b\transformed\drawerlayout-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:slidingpanelayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\f3240e16ca997a6033e529dcbec0f50f\transformed\slidingpanelayout-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:slidingpanelayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\f3240e16ca997a6033e529dcbec0f50f\transformed\slidingpanelayout-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:customview:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\1a5c5f86dece13b406c9808db65b5f36\transformed\customview-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:customview:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\1a5c5f86dece13b406c9808db65b5f36\transformed\customview-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:swiperefreshlayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\316ca7765ce9ea78fca71e7468f12704\transformed\swiperefreshlayout-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:swiperefreshlayout:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\316ca7765ce9ea78fca71e7468f12704\transformed\swiperefreshlayout-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:asynclayoutinflater:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\2924676b8c07fae09d8f511db8f6a84d\transformed\asynclayoutinflater-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:asynclayoutinflater:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\2924676b8c07fae09d8f511db8f6a84d\transformed\asynclayoutinflater-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\26dc216a78c9b09c072a4fedfb90e4c5\transformed\support-compat-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-compat:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\26dc216a78c9b09c072a4fedfb90e4c5\transformed\support-compat-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\14f4eef8ab95a7aa065fc7dbd46a00b5\transformed\versionedparcelable-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:versionedparcelable:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\14f4eef8ab95a7aa065fc7dbd46a00b5\transformed\versionedparcelable-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:cursoradapter:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\ddc06f74a8cc1df3731ff404b68327dd\transformed\cursoradapter-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:cursoradapter:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\ddc06f74a8cc1df3731ff404b68327dd\transformed\cursoradapter-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\27aa4a70234a7fd0814b9a3f64504321\transformed\runtime-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\27aa4a70234a7fd0814b9a3f64504321\transformed\runtime-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:documentfile:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\a63d1bb7f7cafb631b8da871a73e00f7\transformed\documentfile-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:documentfile:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\a63d1bb7f7cafb631b8da871a73e00f7\transformed\documentfile-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:localbroadcastmanager:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\bfc25f95cc903afc62dfbb14189b0ede\transformed\localbroadcastmanager-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:localbroadcastmanager:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\bfc25f95cc903afc62dfbb14189b0ede\transformed\localbroadcastmanager-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:print:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\6e360b5c4343689665afd8b646bc43a9\transformed\print-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:print:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\6e360b5c4343689665afd8b646bc43a9\transformed\print-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\2b4b647fd653665d3381c835a5f58218\transformed\viewmodel-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\2b4b647fd653665d3381c835a5f58218\transformed\viewmodel-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\3f53e5a738d7f8096115b2f0c388b9e7\transformed\livedata-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\3f53e5a738d7f8096115b2f0c388b9e7\transformed\livedata-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata-core:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\f1043cd1e79da8653076836cdeece296\transformed\livedata-core-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata-core:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\f1043cd1e79da8653076836cdeece296\transformed\livedata-core-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\ce11e178ad7f12533ff682e1ba3b5b1a\transformed\runtime-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.1] C:\Users\Hasee\.gradle\caches\transforms-3\ce11e178ad7f12533ff682e1ba3b5b1a\transformed\runtime-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:interpolator:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\006ee261fd4adea729e6406b6febf8ed\transformed\interpolator-28.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:interpolator:28.0.0] C:\Users\Hasee\.gradle\caches\transforms-3\006ee261fd4adea729e6406b6febf8ed\transformed\interpolator-28.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\1\0778c-main (2)\MiNotes\MiNotes\app\src\main\AndroidManifest.xml
